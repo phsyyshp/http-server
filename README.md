@@ -9,7 +9,7 @@
 ## Downloading and Building
 ```
 git clone --depth=1 https://github.com/phsyyshp/http-server
-cd gameEngine
+cd http-server
 mkdir build
 cd build
 cmake ..
